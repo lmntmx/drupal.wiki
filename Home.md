@@ -1,4 +1,4 @@
-### AMBIENTE DE DESARROLLO
+1. ### AMBIENTE DE DESARROLLO
 Instalación de XAMPP (windows)
 Instalación de XAMPP (ubuntu)
 Instalación de XAMPP (Mac)
@@ -6,9 +6,9 @@ MAMP (Mac)
 Kalabox
 Acquia DevDesktop
 
-### INSTALACIÓN
+2. ### INSTALACIÓN
 
-# CONFIGURACIÓN BÁSICA
+3. ### CONFIGURACIÓN BÁSICA
 La barra de administración
 http://leveluptuts.com/tutorials/drupal-tutorials/2-admin-bar-part-1
 http://leveluptuts.com/tutorials/drupal-tutorials/3-admin-bar-part-2
@@ -28,7 +28,7 @@ Regiones
 Añadir hojas de js y CSS
 Javascript
 Preprocesos
-FUNCIONALIDADES CON MODULOS
+4. ### FUNCIONALIDADES CON MODULOS
 Views
 Display Suite
 Panels
@@ -41,10 +41,10 @@ op
 Analitics
 SEO
 Graficas
-CREACIÓN DE MÓDULOS
+5. ### CREACIÓN DE MÓDULOS
 x
 x
-# SERVIDORES DE PRODUCCIÓN
+6. ### SERVIDORES DE PRODUCCIÓN
 Antes de Lanzar el sitio
 AEGIR
 http://planetghost.com/drupal/memcache
@@ -52,5 +52,5 @@ FLUJO DE TRABAJO
 DEV STAGE PROD
 Keep it in code
 Git
-# COMUNIDAD
+7. ### COMUNIDAD
 x
