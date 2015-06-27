@@ -1,4 +1,4 @@
-# AMBIENTE DE DESARROLLO
+### AMBIENTE DE DESARROLLO
 Instalación de XAMPP (windows)
 Instalación de XAMPP (ubuntu)
 Instalación de XAMPP (Mac)
@@ -6,7 +6,7 @@ MAMP (Mac)
 Kalabox
 Acquia DevDesktop
 
-# INSTALACIÓN
+### INSTALACIÓN
 
 # CONFIGURACIÓN BÁSICA
 La barra de administración
