@@ -28,6 +28,7 @@ Regiones
 Añadir hojas de js y CSS
 Javascript
 Preprocesos
+
 4. ### FUNCIONALIDADES CON MODULOS
 Views
 Display Suite
@@ -41,9 +42,11 @@ op
 Analitics
 SEO
 Graficas
+
 5. ### CREACIÓN DE MÓDULOS
 x
 x
+
 6. ### SERVIDORES DE PRODUCCIÓN
 Antes de Lanzar el sitio
 AEGIR
@@ -52,5 +55,6 @@ FLUJO DE TRABAJO
 DEV STAGE PROD
 Keep it in code
 Git
+
 7. ### COMUNIDAD
 x
